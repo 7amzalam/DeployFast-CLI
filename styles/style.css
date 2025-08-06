@@ -1,0 +1,46 @@
+.terminal-window {
+  box-shadow: 0 25px 50px -12px rgba(139, 92, 246, 0.25);
+}
+.terminal-header {
+  background: linear-gradient(90deg, #1e293b 0%, #0f172a 100%);
+}
+.terminal-body {
+  background: linear-gradient(145deg, #0f172a 0%, #1e293b 100%);
+}
+.terminal-line {
+  position: relative;
+  display: inline-block;
+}
+.terminal-cursor {
+  position: absolute;
+  right: -10px;
+  height: 1.2em;
+  border-right: 2px solid #0ffa86;
+  animation: blink 1s step-end infinite;
+}
+.gradient-bg {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+.feature-card {
+  transition: all 0.3s ease;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(10px);
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(139, 92, 246, 0.2);
+}
+.copy-btn {
+  transition: all 0.2s ease;
+}
+.copy-btn:hover {
+  transform: scale(1.05);
+  background: rgba(139, 92, 246, 0.1);
+}
+.copy-btn:active {
+  transform: scale(0.95);
+}
+.testimonial-card {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(10px);
+}
